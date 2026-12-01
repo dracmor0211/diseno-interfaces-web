@@ -1,0 +1,64 @@
+/* SELECTORES: etiqueta, clase, ID, descendiente y atributo */
+body {
+  /* Selector de etiqueta: tipografía base de la página */
+  font-family: Arial, sans-serif;
+}
+
+.card-text {
+  /* Selector de clase: color de texto en las tarjetas del catálogo */
+  color: #212529;
+}
+
+#factura-box {
+  /* Selector de ID: fondo blanco para destacar la sección de factura */
+  background-color: #ffffff;
+}
+
+.container p {
+  /* Selector descendiente: separa las líneas de párrafos dentro de contenedores */
+  line-height: 1.5;
+}
+
+input[required] {
+  /* Selector de atributo: marca visualmente los campos obligatorios del envío */
+  border-left: 3px solid #007bff;
+}
+
+/* PROPIEDADES DE TEXTO */
+h1,
+h2,
+h4 {
+  /* Espaciado entre letras y alineación de títulos */
+  letter-spacing: 0.4px;
+  text-align: left;
+}
+
+/* PROPIEDADES DE IMÁGENES */
+.libro-img {
+  /* Ajusta el ancho, la altura fija y el recorte proporcional de cada imagen */
+  width: 100%;
+  height: 225px;
+  object-fit: cover;
+}
+
+/* PROPIEDADES DE CONTENEDORES */
+.container {
+  /* Limita el ancho máximo y añade margen interior a los contenedores */
+  max-width: 1140px;
+  padding: 12px;
+}
+
+/* PROPIEDADES DE TABLAS */
+.factura-tabla {
+  /* Ocupa todo el ancho disponible y fusiona bordes de celdas */
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.factura-tabla th,
+.factura-tabla td {
+  /* Relleno interno, borde gris y alineación del texto en cabecera y celdas */
+  padding: 8px;
+  border: 1px solid #dee2e6;
+  text-align: left;
+}
